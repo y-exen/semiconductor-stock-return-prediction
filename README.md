@@ -76,10 +76,10 @@ semiconductor-stock-return-prediction/
 ├── analysis.ipynb
 ├── final_panel.csv
 ├── figures/
-│   ├── return_distribution.png
-│   ├── correlation_heatmap.png
-│   ├── rolling_volatility.png
-│   └── lasso_alpha_selection.png
+│   ├── fig1_correlation_matrix.png
+│   ├── fig_2_return_distribution.png
+│   ├── fig3_rolling_volatility.png
+│   └── fig4_lasso_alpha_selection.png
 
 ## Conclusion
 
